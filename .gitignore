@@ -1,0 +1,40 @@
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+credentials*.json
+service-account*.json
+gmail_oauth_client.json
+token.json
+*.pem
+*.key
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Browser profiles and session data
+browser_profiles/
+playwright/.auth/
+
+# Local files
+.DS_Store
+*.log
+
+# Local backups
+backup_before_mvp/
+
+# Backup files
+*.bak
+*.backup
+*.backup_*
+*.before_*
+
+# Email samples
+*.eml
+
+# Additional Google credentials
+client_secret*.json
+*_token.json
